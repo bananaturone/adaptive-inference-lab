@@ -1,22 +1,30 @@
-# Adaptive Inference Lab
+# Adaptive Inference Lab V2
 
-A dependency-free experiment in precision-aware computational routing. This is an offline proxy for model routing, not an LLM benchmark.
+Research prototype: pre-inference complexity routing.
 
-## Run
+## Quick start (Python 3.10+, no dependencies)
 
-Python 3.10+; no dependencies or API keys.
-
-```sh
+```powershell
 python benchmark.py
 python -m unittest discover -s tests -v
 ```
 
-## Method
+The included results use deterministic mock solvers, NOT actual LLMs. They test control flow only. V1 arithmetic evaluator is retained as an exact verifier for supported expressions.
 
-Compare binary64 arithmetic, exact rational arithmetic, and a router that uses a conservative magnitude bound to certify integer-only expressions before escalating to exact arithmetic. Seeded synthetic tasks include small integers, rational division and large integers. Ground truth is constructed independently using integer and Fraction arithmetic. Accuracy uses exact equality, not approximate tolerance.
+## Live experiment
 
-`proxy_work` assigns one unit per visited AST node for float arithmetic and four for rational arithmetic. This is an illustrative assumption, not measured FLOPs, token usage or monetary cost; it excludes routing overhead. Wall-clock measurements include routing overhead and vary by machine. The adaptive implementation performs a float attempt before escalation, so it may be slower than always-exact evaluation. No claim about real LLM performance is supported.
+Use an OpenAI-compatible endpoint (for example a running local Ollama server with installed models). Set actual model identifiers:
 
-## Next experiments
+```powershell
+$env:LLM_BASE_URL = "http://localhost:11434/v1"
+$env:SMALL_MODEL = "your-small-model"
+$env:STRONG_MODEL = "your-strong-model"
+$env:PEER_MODEL = "your-peer-model"
+python benchmark.py --live --count 30 --out live-results.json
+```
 
-Replace arithmetic solvers with actual model adapters; use held-out tasks, measured token costs, repeated seeds and calibrated confidence thresholds. Compare routing against fixed-budget baselines.
+For authenticated endpoints set LLM_API_KEY in your environment; never commit it. Live requests may incur charges. Optional LLM_PRICES is a JSON mapping of model IDs to [input, output] prices per million tokens. Unknown costs are null. Missing usage is recorded as zero tokens, not proof of zero consumption.
+
+## Methodology
+
+Seeded arithmetic questions, same questions for small-only, strong-only and adaptive policies. Exact fractional answers are checked independently. Per-call latency, token usage and estimated price are recorded. V2 uses a deliberately simple complexity heuristic; V3 uses exact verification when available and peer agreement otherwise. Agreement is not calibrated confidence or proof of correctness. Strong-model output can still be wrong; final verification status is exposed. The benchmark covers arithmetic only, not general reasoning. Live provider integration has not been exercised here. No claims about real inference savings are made from mock results.
