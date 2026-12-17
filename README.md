@@ -1,6 +1,6 @@
-# Adaptive Inference Lab V2
+# Adaptive Inference Lab V3
 
-Research prototype: pre-inference complexity routing.
+Research prototype: post-inference verification and disagreement-driven escalation.
 
 ## Quick start (Python 3.10+, no dependencies)
 

@@ -6,7 +6,7 @@
       "accuracy": 0.5333333333333333,
       "calls": 30,
       "tokens": 0,
-      "seconds": 0.0010506879998501972,
+      "seconds": 0.0012763110003106704,
       "cost": null,
       "rows": [
         {
@@ -25,7 +25,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 0.0005263060002107522
+          "seconds": 0.0007033639999463048
         },
         {
           "question": "95 * 32",
@@ -43,7 +43,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 3.166800024700933e-05
+          "seconds": 3.234899986637174e-05
         },
         {
           "question": "29 - 95",
@@ -61,7 +61,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 2.65199996647425e-05
+          "seconds": 3.38109998665459e-05
         },
         {
           "question": "14 + 76",
@@ -79,7 +79,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.7367000054946402e-05
+          "seconds": 2.8633000056288438e-05
         },
         {
           "question": "55 + 4",
@@ -97,7 +97,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 6.053100014469237e-05
+          "seconds": 2.855299999282579e-05
         },
         {
           "question": "12 - 30",
@@ -115,7 +115,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.84580003406154e-05
+          "seconds": 2.5198000003001653e-05
         },
         {
           "question": "65 + 72",
@@ -133,7 +133,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.5142999927775236e-05
+          "seconds": 1.879899991763523e-05
         },
         {
           "question": "26 / 29",
@@ -151,7 +151,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 4.395599989948096e-05
+          "seconds": 2.872400000342168e-05
         },
         {
           "question": "58 * 1",
@@ -169,7 +169,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4672999895992689e-05
+          "seconds": 1.9520000023476314e-05
         },
         {
           "question": "98 - 90",
@@ -187,7 +187,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4342000213218853e-05
+          "seconds": 1.89989996215445e-05
         },
         {
           "question": "55 * 36",
@@ -205,7 +205,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.367999993817648e-05
+          "seconds": 2.0260999917809386e-05
         },
         {
           "question": "20 - 98",
@@ -223,7 +223,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4370999906532234e-05
+          "seconds": 2.298500021424843e-05
         },
         {
           "question": "44 + 12",
@@ -241,7 +241,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.6024000160541618e-05
+          "seconds": 1.3931000012235017e-05
         },
         {
           "question": "49 + 46",
@@ -259,7 +259,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.343099984296714e-05
+          "seconds": 1.651499997024075e-05
         },
         {
           "question": "45 * 6",
@@ -277,7 +277,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.591399995959364e-05
+          "seconds": 1.5052999970066594e-05
         },
         {
           "question": "94 / 69",
@@ -295,7 +295,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4893000297888648e-05
+          "seconds": 1.4402000033442164e-05
         },
         {
           "question": "16 / 11",
@@ -313,7 +313,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4340999769046903e-05
+          "seconds": 1.3450000096781878e-05
         },
         {
           "question": "71 * 81",
@@ -331,7 +331,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.541299980090116e-05
+          "seconds": 1.5173000065260567e-05
         },
         {
           "question": "80 * 74",
@@ -349,7 +349,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3841000054526376e-05
+          "seconds": 1.3871000192011707e-05
         },
         {
           "question": "25 + 6",
@@ -367,7 +367,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4091000139160315e-05
+          "seconds": 1.405100010742899e-05
         },
         {
           "question": "85 - 99",
@@ -385,7 +385,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4732000181538751e-05
+          "seconds": 5.2971000059187645e-05
         },
         {
           "question": "38 + 30",
@@ -403,7 +403,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3510999906429788e-05
+          "seconds": 1.7887000012706267e-05
         },
         {
           "question": "13 / 36",
@@ -421,7 +421,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.360099986413843e-05
+          "seconds": 1.4351999652717495e-05
         },
         {
           "question": "59 * 21",
@@ -439,7 +439,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3190000117901945e-05
+          "seconds": 1.3240000043879263e-05
         },
         {
           "question": "48 * 27",
@@ -457,7 +457,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3229999694885919e-05
+          "seconds": 1.2669000170717482e-05
         },
         {
           "question": "86 * 90",
@@ -475,7 +475,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4101000033406308e-05
+          "seconds": 1.243799988515093e-05
         },
         {
           "question": "88 + 78",
@@ -493,7 +493,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.342999985354254e-05
+          "seconds": 1.3220000255387276e-05
         },
         {
           "question": "82 - 69",
@@ -511,7 +511,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3339999895833898e-05
+          "seconds": 1.4772000213270076e-05
         },
         {
           "question": "94 - 21",
@@ -529,7 +529,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.328999996985658e-05
+          "seconds": 1.3078999927529367e-05
         },
         {
           "question": "60 / 35",
@@ -547,7 +547,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3299999864102574e-05
+          "seconds": 1.4041000213182997e-05
         }
       ]
     },
@@ -555,7 +555,7 @@
       "accuracy": 1.0,
       "calls": 30,
       "tokens": 0,
-      "seconds": 0.00041834199782897485,
+      "seconds": 0.00040693800065128016,
       "cost": null,
       "rows": [
         {
@@ -574,7 +574,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 2.2303999685391318e-05
+          "seconds": 1.5653999980713706e-05
         },
         {
           "question": "95 * 32",
@@ -592,7 +592,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4460999864240875e-05
+          "seconds": 1.3480000234267209e-05
         },
         {
           "question": "29 - 95",
@@ -602,6 +602,222 @@
           "calls": [
             {
               "answer": "-66",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.3521000255423132e-05
+        },
+        {
+          "question": "14 + 76",
+          "answer": "90",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "90",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.4240999917092267e-05
+        },
+        {
+          "question": "55 + 4",
+          "answer": "59",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "59",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.2689999948634068e-05
+        },
+        {
+          "question": "12 - 30",
+          "answer": "-18",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "-18",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.2959999821759993e-05
+        },
+        {
+          "question": "65 + 72",
+          "answer": "137",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "137",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.2399000297591556e-05
+        },
+        {
+          "question": "26 / 29",
+          "answer": "26/29",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "26/29",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.419099999111495e-05
+        },
+        {
+          "question": "58 * 1",
+          "answer": "58",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "58",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.3581000075646443e-05
+        },
+        {
+          "question": "98 - 90",
+          "answer": "8",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "8",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.4132000160316238e-05
+        },
+        {
+          "question": "55 * 36",
+          "answer": "1980",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "1980",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.3070000022707973e-05
+        },
+        {
+          "question": "20 - 98",
+          "answer": "-78",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "-78",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.325999983237125e-05
+        },
+        {
+          "question": "44 + 12",
+          "answer": "56",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "56",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.4291999832494184e-05
+        },
+        {
+          "question": "49 + 46",
+          "answer": "95",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "95",
+              "model": "strong",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            }
+          ],
+          "tokens": 0,
+          "cost": null,
+          "seconds": 1.2968999726581387e-05
+        },
+        {
+          "question": "45 * 6",
+          "answer": "270",
+          "reason": "baseline",
+          "verified": true,
+          "calls": [
+            {
+              "answer": "270",
               "model": "strong",
               "tokens": 0,
               "seconds": 0,
@@ -613,222 +829,6 @@
           "seconds": 1.3619999663205817e-05
         },
         {
-          "question": "14 + 76",
-          "answer": "90",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "90",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.4401000044017565e-05
-        },
-        {
-          "question": "55 + 4",
-          "answer": "59",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "59",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.2878999768872745e-05
-        },
-        {
-          "question": "12 - 30",
-          "answer": "-18",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "-18",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.328999996985658e-05
-        },
-        {
-          "question": "65 + 72",
-          "answer": "137",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "137",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.3200000012147939e-05
-        },
-        {
-          "question": "26 / 29",
-          "answer": "26/29",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "26/29",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.4591999843105441e-05
-        },
-        {
-          "question": "58 * 1",
-          "answer": "58",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "58",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.5202999747998547e-05
-        },
-        {
-          "question": "98 - 90",
-          "answer": "8",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "8",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.4081000244914321e-05
-        },
-        {
-          "question": "55 * 36",
-          "answer": "1980",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "1980",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.3570999726653099e-05
-        },
-        {
-          "question": "20 - 98",
-          "answer": "-78",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "-78",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.357100018140045e-05
-        },
-        {
-          "question": "44 + 12",
-          "answer": "56",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "56",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.4350999663292896e-05
-        },
-        {
-          "question": "49 + 46",
-          "answer": "95",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "95",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.263900003323215e-05
-        },
-        {
-          "question": "45 * 6",
-          "answer": "270",
-          "reason": "baseline",
-          "verified": true,
-          "calls": [
-            {
-              "answer": "270",
-              "model": "strong",
-              "tokens": 0,
-              "seconds": 0,
-              "cost": null
-            }
-          ],
-          "tokens": 0,
-          "cost": null,
-          "seconds": 1.292000024477602e-05
-        },
-        {
           "question": "94 / 69",
           "answer": "94/69",
           "reason": "baseline",
@@ -844,7 +844,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.391100022374303e-05
+          "seconds": 1.3952000244898954e-05
         },
         {
           "question": "16 / 11",
@@ -862,7 +862,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.342999985354254e-05
+          "seconds": 1.359999987471383e-05
         },
         {
           "question": "71 * 81",
@@ -880,7 +880,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.308999981119996e-05
+          "seconds": 1.288900011786609e-05
         },
         {
           "question": "80 * 74",
@@ -898,7 +898,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3330000001587905e-05
+          "seconds": 1.2599000001500826e-05
         },
         {
           "question": "25 + 6",
@@ -916,7 +916,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3029999990976648e-05
+          "seconds": 1.292000024477602e-05
         },
         {
           "question": "85 - 99",
@@ -934,7 +934,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.5172999610513216e-05
+          "seconds": 1.328999996985658e-05
         },
         {
           "question": "38 + 30",
@@ -952,7 +952,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3390999811235815e-05
+          "seconds": 1.5173000065260567e-05
         },
         {
           "question": "13 / 36",
@@ -970,7 +970,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3339999895833898e-05
+          "seconds": 1.4312000075733522e-05
         },
         {
           "question": "59 * 21",
@@ -988,7 +988,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3901000329497037e-05
+          "seconds": 1.4411999927688157e-05
         },
         {
           "question": "48 * 27",
@@ -1006,7 +1006,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.240900019183755e-05
+          "seconds": 1.2648999927478144e-05
         },
         {
           "question": "86 * 90",
@@ -1024,7 +1024,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3821000266034389e-05
+          "seconds": 1.3501000012183795e-05
         },
         {
           "question": "88 + 78",
@@ -1042,7 +1042,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3139999737177277e-05
+          "seconds": 1.3040000339969993e-05
         },
         {
           "question": "82 - 69",
@@ -1060,7 +1060,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4371999895956833e-05
+          "seconds": 1.3159999980416615e-05
         },
         {
           "question": "94 - 21",
@@ -1078,7 +1078,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3039999885222642e-05
+          "seconds": 1.2688999959209468e-05
         },
         {
           "question": "60 / 35",
@@ -1096,21 +1096,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3880999631510349e-05
+          "seconds": 1.4692000149807427e-05
         }
       ]
     },
     "adaptive": {
       "accuracy": 1.0,
-      "calls": 30,
+      "calls": 44,
       "tokens": 0,
-      "seconds": 0.000731830999484373,
+      "seconds": 0.0009889169991765812,
       "cost": null,
       "rows": [
         {
           "question": "82 + 4",
           "answer": "86",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1123,14 +1123,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 0.00013035700021646335
+          "seconds": 2.0791000224562595e-05
         },
         {
           "question": "95 * 32",
           "answer": "3040",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "3040",
               "model": "strong",
@@ -1141,12 +1148,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 4.6471000132441986e-05
+          "seconds": 2.689100028874236e-05
         },
         {
           "question": "29 - 95",
           "answer": "-66",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1159,12 +1166,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 3.29600002260122e-05
+          "seconds": 2.2524000087287277e-05
         },
         {
           "question": "14 + 76",
           "answer": "90",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1177,12 +1184,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 2.5749000087671448e-05
+          "seconds": 1.933900011863443e-05
         },
         {
           "question": "55 + 4",
           "answer": "59",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1195,12 +1202,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.769699974829564e-05
+          "seconds": 1.8597999769554008e-05
         },
         {
           "question": "12 - 30",
           "answer": "-18",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1213,12 +1220,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.656499989621807e-05
+          "seconds": 2.055100003417465e-05
         },
         {
           "question": "65 + 72",
           "answer": "137",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1231,14 +1238,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.631500026633148e-05
+          "seconds": 1.896900039355387e-05
         },
         {
           "question": "26 / 29",
           "answer": "26/29",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "26/29",
               "model": "strong",
@@ -1249,14 +1263,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.7156000012619188e-05
+          "seconds": 2.7050999960920308e-05
         },
         {
           "question": "58 * 1",
           "answer": "58",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "58",
               "model": "strong",
@@ -1267,12 +1288,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.8677999833016656e-05
+          "seconds": 9.92499999483698e-05
         },
         {
           "question": "98 - 90",
           "answer": "8",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1285,14 +1306,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.586400003361632e-05
+          "seconds": 2.1211999865045073e-05
         },
         {
           "question": "55 * 36",
           "answer": "1980",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "1980",
               "model": "strong",
@@ -1303,12 +1331,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.518299995950656e-05
+          "seconds": 3.106700023636222e-05
         },
         {
           "question": "20 - 98",
           "answer": "-78",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1321,12 +1349,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.614499979041284e-05
+          "seconds": 2.129299991793232e-05
         },
         {
           "question": "44 + 12",
           "answer": "56",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1339,12 +1367,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4331999864225509e-05
+          "seconds": 5.485300016516703e-05
         },
         {
           "question": "49 + 46",
           "answer": "95",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1357,14 +1385,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.38810000862577e-05
+          "seconds": 1.9409999822528334e-05
         },
         {
           "question": "45 * 6",
           "answer": "270",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "270",
               "model": "strong",
@@ -1375,14 +1410,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.6325000160577474e-05
+          "seconds": 2.6419999812787864e-05
         },
         {
           "question": "94 / 69",
           "answer": "94/69",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "94/69",
               "model": "strong",
@@ -1393,14 +1435,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 9.630599970478215e-05
+          "seconds": 2.6770999738801038e-05
         },
         {
           "question": "16 / 11",
           "answer": "16/11",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "16/11",
               "model": "strong",
@@ -1411,14 +1460,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 2.366600028835819e-05
+          "seconds": 2.558899996074615e-05
         },
         {
           "question": "71 * 81",
           "answer": "5751",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "5751",
               "model": "strong",
@@ -1429,14 +1485,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.7456000023230445e-05
+          "seconds": 2.9365000045800116e-05
         },
         {
           "question": "80 * 74",
           "answer": "5920",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "5920",
               "model": "strong",
@@ -1447,12 +1510,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4511999779642792e-05
+          "seconds": 2.4836999727995135e-05
         },
         {
           "question": "25 + 6",
           "answer": "31",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1465,12 +1528,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.532299984319252e-05
+          "seconds": 2.084099969579256e-05
         },
         {
           "question": "85 - 99",
           "answer": "-14",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1483,12 +1546,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.5222999991237884e-05
+          "seconds": 1.991099998122081e-05
         },
         {
           "question": "38 + 30",
           "answer": "68",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1501,14 +1564,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.597399977981695e-05
+          "seconds": 2.0451000182220014e-05
         },
         {
           "question": "13 / 36",
           "answer": "13/36",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "13/36",
               "model": "strong",
@@ -1519,14 +1589,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.563399973747437e-05
+          "seconds": 2.657999993971316e-05
         },
         {
           "question": "59 * 21",
           "answer": "1239",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "1239",
               "model": "strong",
@@ -1537,14 +1614,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.4131000170891639e-05
+          "seconds": 2.5348999770358205e-05
         },
         {
           "question": "48 * 27",
           "answer": "1296",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "1296",
               "model": "strong",
@@ -1555,14 +1639,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3510999906429788e-05
+          "seconds": 2.5237999579985626e-05
         },
         {
           "question": "86 * 90",
           "answer": "7740",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "7740",
               "model": "strong",
@@ -1573,12 +1664,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.3680999927601079e-05
+          "seconds": 2.4355999812541995e-05
         },
         {
           "question": "88 + 78",
           "answer": "166",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1591,12 +1682,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.54340000335651e-05
+          "seconds": 2.0421000044734683e-05
         },
         {
           "question": "82 - 69",
           "answer": "13",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1609,12 +1700,12 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.439199968444882e-05
+          "seconds": 1.9558999611035688e-05
         },
         {
           "question": "94 - 21",
           "answer": "73",
-          "reason": "complexity heuristic",
+          "reason": "exact verification passed",
           "verified": true,
           "calls": [
             {
@@ -1627,14 +1718,21 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.5513000107603148e-05
+          "seconds": 0.0001999720002459071
         },
         {
           "question": "60 / 35",
           "answer": "12/7",
-          "reason": "complexity heuristic",
+          "reason": "verification failed; escalated",
           "verified": true,
           "calls": [
+            {
+              "answer": "0",
+              "model": "small",
+              "tokens": 0,
+              "seconds": 0,
+              "cost": null
+            },
             {
               "answer": "12/7",
               "model": "strong",
@@ -1645,7 +1743,7 @@
           ],
           "tokens": 0,
           "cost": null,
-          "seconds": 1.7397000192431733e-05
+          "seconds": 3.145800019410672e-05
         }
       ]
     }

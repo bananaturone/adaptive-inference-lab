@@ -57,8 +57,13 @@ class Router:
         if policy=='strong': answer=ask(self.strong); reason='baseline'
         elif policy=='small': answer=ask(self.small); reason='baseline'
         elif policy=='adaptive':
-            model=self.strong if complex_task(q) else self.small
-            answer=ask(model); reason='complexity heuristic'
+            answer=ask(self.small); verdict=verify(q,answer)
+            if verdict is True: reason='exact verification passed'
+            elif verdict is False: answer=ask(self.strong); reason='verification failed; escalated'
+            else:
+                peer=ask(self.peer)
+                if normalize(peer)==normalize(answer): reason='agreement (unverified)'
+                else: answer=ask(self.strong); reason='disagreement; escalated'
         else: raise ValueError('Unknown policy')
         costs=[r.cost for r in calls]
         return dict(answer=answer, reason=reason, verified=verify(q,answer), calls=[asdict(r) for r in calls], tokens=sum(r.tokens for r in calls), cost=sum(costs) if all(c is not None for c in costs) else None, seconds=time.perf_counter()-start)
