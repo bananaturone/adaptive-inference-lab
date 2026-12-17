@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "count": 300,
+  "results": {
+    "fast": {
+      "accuracy": 0.48,
+      "proxy_work": 1500,
+      "elapsed_ms": 3.7823720001597394,
+      "routes": {
+        "fast": 300
+      }
+    },
+    "exact": {
+      "accuracy": 1.0,
+      "proxy_work": 6000,
+      "elapsed_ms": 3.4416959999816754,
+      "routes": {
+        "exact": 300
+      }
+    },
+    "adaptive": {
+      "accuracy": 1.0,
+      "proxy_work": 5500,
+      "elapsed_ms": 6.524330000047485,
+      "routes": {
+        "fast": 100,
+        "escalated": 200
+      }
+    }
+  }
+}
