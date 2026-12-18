@@ -1,0 +1,47 @@
+{
+  "mode": "mock",
+  "settings": {
+    "live": false,
+    "train_count": 300,
+    "count": 200,
+    "seed": 42,
+    "threshold": 0.8,
+    "out": "learned-results.json"
+  },
+  "train_count": 300,
+  "test_count": 200,
+  "results": {
+    "small": {
+      "accuracy": 0.495,
+      "calls": 200,
+      "small_calls": 200,
+      "strong_calls": 0,
+      "seconds": 0.004285097999400023,
+      "cost": null
+    },
+    "strong": {
+      "accuracy": 1.0,
+      "calls": 200,
+      "small_calls": 0,
+      "strong_calls": 200,
+      "seconds": 0.003277734000221244,
+      "cost": null
+    },
+    "adaptive": {
+      "accuracy": 1.0,
+      "calls": 301,
+      "small_calls": 200,
+      "strong_calls": 101,
+      "seconds": 0.005646263004109642,
+      "cost": null
+    },
+    "learned": {
+      "accuracy": 1.0,
+      "calls": 200,
+      "small_calls": 99,
+      "strong_calls": 101,
+      "seconds": 0.005756633001055889,
+      "cost": null
+    }
+  }
+}
